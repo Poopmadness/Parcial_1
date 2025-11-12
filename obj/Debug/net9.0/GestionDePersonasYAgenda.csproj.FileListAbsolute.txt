@@ -1,0 +1,14 @@
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\bin\Debug\net9.0\GestionDePersonasYAgenda.exe
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\bin\Debug\net9.0\GestionDePersonasYAgenda.deps.json
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\bin\Debug\net9.0\GestionDePersonasYAgenda.runtimeconfig.json
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\bin\Debug\net9.0\GestionDePersonasYAgenda.dll
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\bin\Debug\net9.0\GestionDePersonasYAgenda.pdb
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.AssemblyInfo.cs
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.dll
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\refint\GestionDePersonasYAgenda.dll
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.pdb
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\GestionDePersonasYAgenda.genruntimeconfig.cache
+C:\Users\hp\source\repos\Progra 3\GestionDePersonasYAgenda\GestionDePersonasYAgenda\obj\Debug\net9.0\ref\GestionDePersonasYAgenda.dll
