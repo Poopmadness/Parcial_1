@@ -1,0 +1,14 @@
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\bin\Debug\net9.0\InventarioRapido.exe
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\bin\Debug\net9.0\InventarioRapido.deps.json
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\bin\Debug\net9.0\InventarioRapido.runtimeconfig.json
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\bin\Debug\net9.0\InventarioRapido.dll
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\bin\Debug\net9.0\InventarioRapido.pdb
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.AssemblyInfo.cs
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.dll
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\refint\InventarioRapido.dll
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.pdb
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\InventarioRapido.genruntimeconfig.cache
+C:\Users\hp\source\repos\Progra 3\InventarioRapido\InventarioRapido\obj\Debug\net9.0\ref\InventarioRapido.dll
